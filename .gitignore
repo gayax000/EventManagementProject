@@ -10,15 +10,12 @@ appsettings.Local.json
 appsettings.Development.local.json
 
 # Environment Secrets & Credentials
-.env
-.env.*
 !.env.example
 
 # Node / React
 node_modules/
 dist/
 build/
-.env.local
 
 # Flutter / Dart
 .dart_tool/
@@ -37,7 +34,7 @@ venv/
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/
 
 # Scratch & Temporary
 scratch/
+config.bat
